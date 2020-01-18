@@ -1,1 +1,1 @@
-1. [First steps](https://github.com/elijahkash/libft/wiki/First-steps)
+### 1. [First steps](https://github.com/elijahkash/libft/wiki/First-steps)
