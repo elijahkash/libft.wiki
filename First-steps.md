@@ -16,9 +16,9 @@ int	main(void)
 - **_Why? And what does it mean?_**
 
   - I wrote a simple memory manager. In short, it collects and stores all the memory allocated by `malloc()`. All other functions in the library (again: by default) use this manager. At the beginning of each program, it must be initialized and deleted at the end. This is exactly what the `ft_memman_init()` and `ft_memman_clean()` functions do. And if you are going to use my _libft_, you probably should use them too.
-  > Look at the [Memory manager](https://github.com/elijahkash/libft/wiki/Memory-manager) page for details.
+  > Take a look at the [Memory manager](https://github.com/elijahkash/libft/wiki/Memory-manager) page for details.
   - For best performance, `ft_printf ()` uses output buffer mechanics. And for extremely performance (again: by defaul) it doesn’t guarantee to print something in **_stdout_**. I set output buffer size at `8192` (8 kb). If it is filled, it is displayed (8 kb at a time). And in order to guarantee that everything that we wanted to print will really be printed, it is necessary to call `ft_force_buff()` before `exit()` the program.
-  > Look at the [Output buffer](https://github.com/elijahkash/libft/wiki/Output-buffer) page for details.
+  > Take a look at the [Output buffer](https://github.com/elijahkash/libft/wiki/Output-buffer) page for details.
 
 - **_I started using/exploring your _libft_, and found that all the functions declared in [ft_libc.h](https://github.com/elijahkash/libft/blob/master/includes/ft_libc.h) implemented like this [ft_strlen.c](https://github.com/elijahkash/libft/blob/master/sources/ft_libc/ft_strlen.c). Why and what for?_**
 
@@ -28,4 +28,4 @@ int	main(void)
 
 - **_What if I don't want to use the memory manager or want the printf to immediately output information? And how can I switch between self-written and standard functions?_**
 
-Don't worry! It really easy to change this!
+  - Don't worry! It's really easy to change! Take a look at the [libft_mod](https://github.com/elijahkash/libft/wiki/libft_mod) page for an answer!
