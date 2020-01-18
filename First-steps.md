@@ -29,3 +29,4 @@ int	main(void)
 - **_What if I don't want to use the memory manager or want the printf to immediately output information? And how can I switch between self-written and standard functions?_**
 
   - Don't worry! It's really easy to change! Take a look at the [libft_mod](https://github.com/elijahkash/libft/wiki/libft_mod) page for an answer!
+> [GO TO NEXT PAGE --->](https://github.com/elijahkash/libft/wiki/libft_mod)
