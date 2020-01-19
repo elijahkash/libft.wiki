@@ -35,3 +35,5 @@ If this macro defined (by default), the memory manager will be used.
 
 **Comment** out this line and recompile the library.Now `ft_malloc()` is equivalent to the standard `malloc()`.
 > Not safe! Disable the memory manager and xmalloc_mod only if you know exactly what you are doing!
+
+> [GO TO NEXT PAGE --->](https://github.com/elijahkash/libft/wiki/Output-buffer)
