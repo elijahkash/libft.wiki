@@ -38,7 +38,7 @@ This function **_must be called_** at the end of program (or before `exit()`). I
 
 - #### `ft_malloc(); ft_remalloc(); ft_free()`
 
-**_You should use these functions instead standard_**! Really, with my library there is no reason to use `malloc(); etc.`
+**_You should use these functions instead standard_**! Really, with my library there is no reason to use `malloc() realloc() and free()`
 > Even if you turn off memory manager, you have no need to change `ft_malloc()` to `malloc()`! Check [malloc.c](https://github.com/elijahkash/libft/blob/master/sources/ft_memman/ft_malloc.c)!
 
 All you need to know is that either `ft_malloc()` and `ft_remalloc()` will allocate memory for you, or they will call `ft_error_free_exit(ERR_MEMALLOC_MSG, MEMERR_CODE)`! And `ft_free()` either `free()` the requested memory, or prints an error message (if this memory was not allocated) and returns control to the program (not fault like standard).
@@ -46,6 +46,14 @@ All you need to know is that either `ft_malloc()` and `ft_remalloc()` will alloc
 - ##### Should I do something if I disable memory manager?
 
 No, all functions will be work correct. Check memory manager sources to find answer.
+
+- #### `#define` values
+
+| `#define` | Description |
+| --- | --- |
+| `# define INIT_MM_SIZE 128` | Under how many pointers the memory will be allocated during initialization. |
+| `# define MM_MAX_INCREMENT 1024` | Maximum step to increase memory manager size |
+| `# define MM_DIFF_FOR_TRIM 64` | If after `ft_free()` `curlen` of mem_manager < `max_size / 2 - MM_DIFF_FOR_TRIM` mem_manager size will be halved |
 
 - ## Example
 
