@@ -100,3 +100,5 @@ Output:
 > If you cannot get a pointer to the value to be added to the vector, use [ft_eval.h](https://github.com/elijahkash/libft/blob/master/includes/ft_eval.h)
 
 > You can also find ready-made comparison functions in [ft_cmp.h](https://github.com/elijahkash/libft/blob/master/includes/ft_cmp.h)
+
+> [GO TO NEXT PAGE --->](https://github.com/elijahkash/libft/wiki/Deque)
