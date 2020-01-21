@@ -1,5 +1,5 @@
 #### The output buffer allows you to significantly speed up the process of outputting information to file descriptor (fd).  It also supports the ability to work simultaneously with an unlimited number of `fd` (by creating his own buffer for every `fd`). Used by `ft_printf()`
-> That's header with API: [ft_outbuff.h](https://github.com/elijahkash/libft/blob/master/includes/ft_outbuff.h) and this is folder with implementation: [sources/ft_outbuff/](https://github.com/elijahkash/libft/blob/master/sources/ft_outbuff)
+> This is header with API: [ft_outbuff.h](https://github.com/elijahkash/libft/blob/master/includes/ft_outbuff.h) and this is the implementation folder: [sources/ft_outbuff/](https://github.com/elijahkash/libft/blob/master/sources/ft_outbuff)
 
 - ##### `int ft_buf_add(int fd, const char *str, size_t len);`
 
