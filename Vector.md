@@ -22,7 +22,7 @@ typedef struct		s_vector
 
 | Definition | Description |
 | --- | --- |
-| `void vect_init(t_vect *restrict self, size_t item_size, size_t init_len)` | Initializes the vector `self`. `init_len` - initial size of vecton (number of elements), must be `> 0`. |
+| `void vect_init(t_vect *restrict self, size_t item_size, size_t init_len)` | Initializes the vector `self`. `init_len` - initial size of vector (number of elements), must be `> 0`. |
 | `void vect_del(t_vect *restrict self)` | Free memory and fill `self` by zero. |
 | `void vect_extend(t_vect *restrict self, size_t n)` | Extends the vector to fit `self->curlen + n` elements. |
 | `void vect_shrink(t_vect *restrict self, size_t reserve)` | Shrink the vector to fit no more then `self->curlen + reserve` elements. |
