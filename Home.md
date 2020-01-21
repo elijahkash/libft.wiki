@@ -4,3 +4,4 @@
 ### 3. [**_Output buffer_**](https://github.com/elijahkash/libft/wiki/Output-buffer)
 ### 4. [**_Memory manager_**](https://github.com/elijahkash/libft/wiki/Memory-manager)
 ### 5. [**_Vector_**](https://github.com/elijahkash/libft/wiki/_Vector_)
+### 6. [**_Deque_**](https://github.com/elijahkash/libft/wiki/Deque)
