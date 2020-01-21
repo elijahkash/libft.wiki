@@ -2,7 +2,7 @@
 
 - ##### Avoid the checking result after every `malloc()` and for every function which called `malloc()` inside! 
 - ##### Get easy way to `free()` all allocated memory before `exit()` (**_especially_** in case of critical errors and abort program);
-> That's header with API: [ft_memory_manager.h](https://github.com/elijahkash/libft/blob/master/includes/ft_memory_manager.h) and this is folder with implementation: [sources/ft_memman/](https://github.com/elijahkash/libft/blob/master/sources/ft_memman)
+> This is the header with API: [ft_memory_manager.h](https://github.com/elijahkash/libft/blob/master/includes/ft_memory_manager.h) and this is the implementation folder: [sources/ft_memman/](https://github.com/elijahkash/libft/blob/master/sources/ft_memman)
 
 - ## Error management
 
