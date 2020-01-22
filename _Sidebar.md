@@ -5,3 +5,4 @@
 1. [**_Vector_**](https://github.com/elijahkash/libft/wiki/Vector)
 1. [**_Deque_**](https://github.com/elijahkash/libft/wiki/Deque)
 1. [**_List on array_**](https://github.com/elijahkash/libft/wiki/List-on-array)
+1. [**_Other useful utils_**](https://github.com/elijahkash/libft/wiki/Other-useful-utils)
