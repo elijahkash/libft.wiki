@@ -35,3 +35,61 @@ If `curlen = 0` `head == tail == ALST_SPEC_VALUE`
 Also `tail.next` always equal `ALST_SPEC_VALUE`.
 
 - ## Example №1
+```
+#include <libft.h>
+
+void	print(void *data)
+{
+	ft_printf("%d ", *(int *)data);
+}
+
+void	test(void)
+{
+	t_alst	lst[1];
+
+	alst_init(lst, sizeof(int), 2);
+
+	alst_add_head(lst, ft_i(10));
+	alst_add_tail(lst, ft_i(20));
+	alst_add_tail(lst, ft_i(30));
+	alst_add_head(lst, ft_i(40));
+	alst_add_after(lst, lst->head ,ft_i(50));
+	alst_map(lst, print);
+
+	alst_del(lst);
+	return ;
+}
+
+int	main(void)
+{
+	ft_memman_init();
+	test();
+	ft_printf("\n");
+	ft_force_buff();
+	ft_memman_clean();
+	return (0);
+}
+```
+Output:
+```
+> a.out
+40 50 10 20 30
+```
+
+- ## Example №2
+Implementation of the `alst_map()` function (traversal of the list):
+```
+void	alst_map(t_alst *restrict self, void (*func)(void *))
+{
+	size_t		cur;
+	t_alst_item	tmp;
+
+	cur = self->head;
+	while (cur != ALST_SPEC_VALUE)
+	{
+		tmp = self->list[cur];
+		func(alst(self, tmp.self));
+		cur = tmp.next;
+	}
+}
+```
