@@ -111,3 +111,4 @@ void	alst_map(t_alst *restrict self, void (*func)(void *))
 	}
 }
 ```
+> [GO TO NEXT PAGE --->](https://github.com/elijahkash/libft/wiki/Other useful utils)
