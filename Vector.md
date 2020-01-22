@@ -45,7 +45,7 @@ typedef struct		s_vector
 | `void vect_sort(t_vect *restrict self, int (*cmp)(const void *, const void *), void (*sort)(void *, size_t, size_t, int (*cmp)(const void *, const void *)))` | Sorted vector. |
 | `size_t vect_bin_find(t_vect *self, void *data, int (*cmp)(const void *, const void *))` | Binary search by vector. Returns `i + 1` - index of the found element + 1, `0` otherwise. |
 
-- ## Example
+- ## Example №1
 ```
 #include <libft.h>
 
@@ -100,5 +100,79 @@ Output:
 > If you cannot get a pointer to the value to be added to the vector, use [ft_eval.h](https://github.com/elijahkash/libft/blob/master/includes/ft_eval.h)
 
 > You can also find ready-made comparison functions in [ft_cmp.h](https://github.com/elijahkash/libft/blob/master/includes/ft_cmp.h)
+- ## Example №2
+```
+#include <libft.h>
 
+void	print(const void *data)
+{
+	ft_printf("\"%s\" ", *(char **)data);
+}
+
+void	del_mem(const void *data)
+{
+	ft_memdel((void **)data);
+}
+
+void	fill_data(t_vect *vector)
+{
+	int	ret;
+	char	*line;
+
+	vect_add_mem(vector, "under this str need alloc memory!", 34);
+	while ((ret = ft_get_next_line(0, &line)) > 0)
+		vect_add(vector, &line);
+	ft_memdel((void **)&line);
+}
+
+void	print_data(t_vect *vector)
+{
+	char	*tmp;
+
+	vect_map(vector, print);
+	ft_printf("\n");
+	vect_sort(vector, ft_scmp, ft_qsort);
+	vect_map(vector, print);
+	ft_printf("\n");
+	if (vector->curlen > 0)
+	{
+		tmp = *(char **)vect_pop(vector);
+		vect_add_i(vector, &tmp, 0);
+	}
+	if (vector->curlen > 3)
+		ft_memdel(vect_pop_i(vector, 2));
+	vect_map(vector, print);
+	ft_printf("\n");
+	return ;
+}
+
+int	main(void)
+{
+	t_vect	vector[1];
+
+	ft_memman_init();
+
+	vect_init(vector, PTR_SIZE, 1);
+	fill_data(vector);
+	print_data(vector);
+	vect_map(vector, del_mem);
+	vect_del(vector);
+
+	ft_force_buff();
+	ft_memman_clean();
+	return (0);
+}
+```
+Output:
+```
+> a.out
+> beee
+> abcd
+> qwerty
+> fghj
+> caar
+"under this str need alloc memory!" "beee" "abcd" "qwerty" "fghj" "caar" 
+"abcd" "beee" "caar" "fghj" "qwerty" "under this str need alloc memory!" 
+"under this str need alloc memory!" "abcd" "caar" "fghj" "qwerty"
+```
 > [GO TO NEXT PAGE --->](https://github.com/elijahkash/libft/wiki/Deque)
