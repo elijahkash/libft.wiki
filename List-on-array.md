@@ -1,4 +1,4 @@
-### My own implementation of a lists on `C`. For best performance implemented using dynamic array!
+### My own implementation of a lists on `C`. For best performance implemented using array!
 
 > This is the header with API: [ft_list_on_arr.h](https://github.com/elijahkash/libft/blob/master/includes/ft_list_on_arr.h) and this is the implementation folder: [sources/ft_list_on_arr/](https://github.com/elijahkash/libft/blob/master/sources/ft_list_on_arr)
 
@@ -26,3 +26,12 @@ typedef struct			s_list_on_arr
 }				t_alst;
 ```
 [[images/alst_structure.png]]
+> This is a dynamic structure! If the reserved memory is over, reallocation will be made with a 2-fold increase in size! 
+
+- #### `# define ALST_SPEC_VALUE	((size_t)(0 - 1))`
+
+This is a special value (aka `NULL` for classic list) to indicate empty value.
+If `curlen = 0` `head == tail == ALST_SPEC_VALUE`
+Also `tail.next` always equal `ALST_SPEC_VALUE`.
+
+- ## Example №1
