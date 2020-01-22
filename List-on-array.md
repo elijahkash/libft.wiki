@@ -25,3 +25,4 @@ typedef struct			s_list_on_arr
 	size_t			max_size;
 }				t_alst;
 ```
+[[images/alst_structure.png]]
