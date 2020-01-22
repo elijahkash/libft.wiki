@@ -34,6 +34,24 @@ This is a special value (aka `NULL` for classic list) to indicate empty value.
 If `curlen = 0` `head == tail == ALST_SPEC_VALUE`
 Also `tail.next` always equal `ALST_SPEC_VALUE`.
 
+- ## Function
+
+| Definition | Description |
+| --- | --- |
+| `void alst_init(t_alst *self, size_t item_size, size_t init_len)` | Initializes the alst `self`. `init_len` - initial size of alst (number of elements), must be `> 0`. |
+| `void alst_del(t_alst *self)` | Free memory and fill `self` by zero. |
+| `void alst_extend(t_alst *self)` | Doubles the `self` |
+| `size_t alst_get_space(t_alst *self)` | Finds a place for a new item and reserve it. |
+| `void *alst(t_alst *self, size_t item)` | Returns pointer to the `i`-th element of a alst (not by order but by mem). |
+| `void *alst_head(t_alst *self)` | Returns pointer to the first (head) element of a alst |
+| `void *alst_tail(t_alst *self)` | Returns pointer to the last (tail) element of a alst |
+| `t_alst_item *alst_add_head(t_alst *self, void *data)` | Adds an element from data to the head of the alst. Extends alst if necessary. |
+| `t_alst_item *alst_add_tail(t_alst *self, void *data)` | Adds an element from data to the tail of the alst. Extends alst if necessary. |
+| `t_alst_item *alst_add_after(t_alst *self, size_t item, void *data)` | Adds an element from data to the  the alst after particular item. Extends alst if necessary. |
+| `void *alst_pop_head(t_alst *self)` | Removes and returns pointer to the item at the head of the alst. Save the data from this pointer, otherwise it will be lost. |
+| `void *alst_pop_after(t_alst *self, size_t item)` | Removes and returns pointer to the item after particular item of the alst. Save the data from this pointer, otherwise it will be lost. |
+| `void alst_map(t_alst *self, void (*func)(void *))` | Iterates over the entire alst from the beginning, applying the `func` function to each element. |
+
 - ## Example №1
 ```
 #include <libft.h>
