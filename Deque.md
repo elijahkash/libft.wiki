@@ -20,6 +20,7 @@ typedef struct		s_deq
   - `max_len` : size of reserved memory (number of elements)
   - `front` : position of the first element
   - `back` : position of the last element
+> This is a dynamic structure! If the reserved memory is over, reallocation will be made with a 2-fold increase in size! 
 
 - ## Functions
 
