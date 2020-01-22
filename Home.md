@@ -3,6 +3,6 @@
 ### 2. [**_libft_mod_**](https://github.com/elijahkash/libft/wiki/libft_mod)
 ### 3. [**_Output buffer_**](https://github.com/elijahkash/libft/wiki/Output-buffer)
 ### 4. [**_Memory manager_**](https://github.com/elijahkash/libft/wiki/Memory-manager)
-### 5. [**_Vector_**](https://github.com/elijahkash/libft/wiki/_Vector_)
+### 5. [**_Vector_**](https://github.com/elijahkash/libft/wiki/Vector)
 ### 6. [**_Deque_**](https://github.com/elijahkash/libft/wiki/Deque)
 ### 7. [**_List on array_**](https://github.com/elijahkash/libft/wiki/List-on-array)
