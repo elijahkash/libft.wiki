@@ -17,7 +17,7 @@ typedef struct		s_vector
   - `item_size` : size of each item in bytes 
   - `cur_len` : current vector length (number of elements)
   - `max_len` : size of reserved memory (number of elements)
-
+> This is a dynamic structure! If the reserved memory is over, reallocation will be made with a 2-fold increase in size! 
 - ## Functions
 
 | Definition | Description |
