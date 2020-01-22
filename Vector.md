@@ -41,7 +41,7 @@ typedef struct		s_vector
 | `void *vect_pop_p(t_vect *restrict self, void *item)` | Removes and returns `item` from the vector. Save the data from this pointer, otherwise it will be lost. |
 | `void *vect_find_back(t_vect *restrict self, void *data, int (*cmp)(const void *, const void *))` | Iterates over the entire vector from the end, comparing each element with `data` using `cmp`. Returns the item on the first matching item. `NULL` otherwise. |
 | `void *vect_find_front(t_vect *restrict self, void *data, int (*cmp)(const void *, const void *))` | Iterates over the entire vector from the beginning, comparing each element with `data` using `cmp`. Returns the item on the first matching item. `NULL` otherwise. |
-| `void vect_map(t_vect *restrict self, void (*func)(const void *))` | Iterates over the entire vector from the beginning, applying the `func` function to each element. |
+| `void vect_map(t_vect *restrict self, void (*func)(void *))` | Iterates over the entire vector from the beginning, applying the `func` function to each element. |
 | `void vect_sort(t_vect *restrict self, int (*cmp)(const void *, const void *), void (*sort)(void *, size_t, size_t, int (*cmp)(const void *, const void *)))` | Sorted vector. |
 | `size_t vect_bin_find(t_vect *self, void *data, int (*cmp)(const void *, const void *))` | Binary search by vector. Returns `i + 1` - index of the found element + 1, `0` otherwise. |
 
@@ -52,7 +52,7 @@ typedef struct		s_vector
 #include <stdlib.h>
 #include <time.h>
 
-void	print(const void *data)
+void	print(void *data)
 {
 	ft_printf("%d ", *(int *)data);
 }
@@ -104,12 +104,12 @@ Output:
 ```
 #include <libft.h>
 
-void	print(const void *data)
+void	print(void *data)
 {
 	ft_printf("\"%s\" ", *(char **)data);
 }
 
-void	del_mem(const void *data)
+void	del_mem(void *data)
 {
 	ft_memdel((void **)data);
 }
