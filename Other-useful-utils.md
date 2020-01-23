@@ -6,11 +6,7 @@
 > [`ft_printf.h`](https://github.com/elijahkash/libft/blob/master/includes/ft_printf.h) [`prf_includes`](https://github.com/elijahkash/libft/blob/master/includes/prf_includes) [`printf_src`](https://github.com/elijahkash/libft/blob/master/sources/printf_src)
 - ## ft_qsort
 > [`ft_sort.h`](https://github.com/elijahkash/libft/blob/master/includes/ft_sort.h) [`ft_sort.c`](https://github.com/elijahkash/libft/blob/master/sources/ft_sort.c)
-- ## options
-> [`ft_options.h`](https://github.com/elijahkash/libft/blob/master/includes/ft_options.h) [`ft_options.c`](https://github.com/elijahkash/libft/blob/master/sources/ft_options.c)
-- ## [libft part `II` functions](https://github.com/elijahkash/libft/blob/master/docs/libft.en.pdf)
-> [`ft_diff_utils.h`](https://github.com/elijahkash/libft/blob/master/includes/ft_diff_utils.h) [`ft_diff_utils`](https://github.com/elijahkash/libft/blob/master/sources/ft_diff_utils)
 - ## ft_print_memory
 > [`ft_print_memory.c`](https://github.com/elijahkash/libft/blob/master/sources/ft_diff_utils/ft_print_memory.c)
-- ## other
-> [`ft_diff_utils.h`](https://github.com/elijahkash/libft/blob/master/includes/ft_diff_utils.h) [`ft_diff_utils`](https://github.com/elijahkash/libft/blob/master/sources/ft_diff_utils)
+
+> [GO TO NEXT PAGE](https://github.com/elijahkash/libft/wiki/Other-functions)
