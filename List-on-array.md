@@ -2,7 +2,7 @@
 
 > This is the header with API: [ft_list_on_arr.h](https://github.com/elijahkash/libft/blob/master/includes/ft_list_on_arr.h) and this is the implementation folder: [sources/ft_list_on_arr/](https://github.com/elijahkash/libft/blob/master/sources/ft_list_on_arr)
 
-> If you are confused and do not understand why I bother with implementing a list on an array, read [this](http://kejser.org/the-effect-of-cpu-caches-and-memory-access-patterns/) or [this](https://habr.com/ru/post/281929/) or [google](https://www.google.com/) something like `array vs list`, `access memory time/test` or etc.
+> If you are confused and do not understand why I bother with implementing a list on an array, read [this](http://kejser.org/the-effect-of-cpu-caches-and-memory-access-patterns/) or [this](https://habr.com/ru/post/281929/) or [this](https://computationstructures.org/lectures/vm/vm.html) or [google](https://www.google.com/) something like `array vs list`, `access memory time/test`, `cpu & cache & paging & tact` or etc.
 
 - ## Structure
 ```
