@@ -1,7 +1,7 @@
 - ## gnl
 > [`ft_get_next_line.h`](https://github.com/elijahkash/libft/blob/master/includes/ft_get_next_line.h) [`ft_get_next_line.c`](https://github.com/elijahkash/libft/blob/master/sources/ft_get_next_line.c)
 
-Separate school 42 [project](https://github.com/elijahkash/libft/blob/master/docs/get_next_line.en.pdf).
+Separate school 42 [project](https://www.google.com/search?q=ecole+42+subjects&oq=ecole+42+subjects).
 
 Сlone standard `getline()` from libc.
 
@@ -13,7 +13,7 @@ Implementation of `gnl` for read from `stdin` only and with high performance!
 - ## ft_printf
 > [`ft_printf.h`](https://github.com/elijahkash/libft/blob/master/includes/ft_printf.h) [`prf_includes`](https://github.com/elijahkash/libft/blob/master/includes/prf_includes) [`printf_src`](https://github.com/elijahkash/libft/blob/master/sources/printf_src)
 
-Separate school 42 [project](https://github.com/elijahkash/libft/blob/master/docs/ft_printf.en.pdf).
+Separate school 42 [project](https://www.google.com/search?q=ecole+42+subjects&oq=ecole+42+subjects).
 
 The following functionality is implemented:
   - `%%`
