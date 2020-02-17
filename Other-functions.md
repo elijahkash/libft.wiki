@@ -1,6 +1,6 @@
 > ### [`ft_diff_utils.h`](https://github.com/elijahkash/libft/blob/master/includes/ft_diff_utils.h) [`ft_diff_utils`](https://github.com/elijahkash/libft/blob/master/sources/ft_diff_utils)
 
-- ## [libft part `II` functions](https://github.com/elijahkash/libft/blob/master/docs/libft.en.pdf)
+- ## [libft part `II` functions](https://www.google.com/search?q=ecole+42+subjects&oq=ecole+42+subjects)
 
 - ## Other functions
 
