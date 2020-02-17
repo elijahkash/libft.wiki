@@ -22,7 +22,7 @@ int	main(void)
 
 - **_I started using/exploring your _libft_, and found that all the functions declared in [ft_libc.h](https://github.com/elijahkash/libft/blob/master/includes/ft_libc.h) implemented like this [ft_strlen.c](https://github.com/elijahkash/libft/blob/master/sources/ft_libc/ft_strlen.c). Why and what for?_**
 
-  - By [libft subject](https://github.com/elijahkash/libft/blob/master/docs/libft.en.pdf) and in all next `C` projects, we can't use functions from _libc_ (except some basic like `malloc(), free(), write()` and e.g.). So all this functions have my own (and fully correct) implementation.
+  - By [libft subject](https://www.google.com/search?q=ecole+42+subjects&oq=ecole+42+subjects) and in all next `C` projects, we can't use functions from _libc_ (except some basic like `malloc(), free(), write()` and e.g.). So all this functions have my own (and fully correct) implementation.
   - But this is a good library! And I will continue to use it in all of my next `C` projects (even after school 21). So it would be nice to have an easy way to get all the power of the `C` language and use _libc_ functions instead of mine!
   - In addition, it’s nice to have a simple way to explore how the program’s performance will change when switching from self-written to standard functions.
 
