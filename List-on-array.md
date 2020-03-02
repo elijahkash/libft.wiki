@@ -28,7 +28,7 @@ typedef struct			s_list_on_arr
 [[images/alst_structure.png]]
 > This is a dynamic structure! If the reserved memory is over, reallocation will be made with a 2-fold increase in size! 
 
-- #### `# define ALST_SPEC_VALUE	((size_t)(0 - 1))`
+- #### `# define ALST_SPEC_VALUE	__SIZE_MAX__`
 
 This is a special value (aka `NULL` for classic list) to indicate empty value.
 If `curlen = 0` `head == tail == ALST_SPEC_VALUE`
